@@ -1,0 +1,66 @@
+#tool for api call
+
+###
+#addition api call
+
+POST  http://127.0.0.1:8000/add/
+Content-Type: application/json
+
+{
+    "num1":10,
+    "num2":20
+}
+
+###
+#multiplication api call
+
+POST http://127.0.0.1:8000/mul/
+Content-Type: application/json
+
+{
+    "num1":10,
+    "num2":20
+}
+
+###
+#subtration api call
+
+POST http://127.0.0.1:8000/sub/
+Content-Type: application/json
+
+{
+    "num1":40,
+    "num2":20
+}
+
+###
+# division api call
+
+POST http://127.0.0.1:8000/div/
+Content-Type: application/json 
+
+{
+    "num1":10,
+    "num2":3
+}
+
+###
+# cube api call
+
+POST http://127.0.0.1:8000/cub/
+Content-Type: application/json 
+
+{
+    "num":2
+}
+
+###
+# factorial api call
+
+POST http://127.0.0.1:8000/facto/
+Content-Type: application/json 
+
+{
+    "num":4
+}
+
